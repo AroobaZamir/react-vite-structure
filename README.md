@@ -25,18 +25,18 @@ Vite is a modern frontend build tool that is:
 📦 Lightweight and supports React out of the box.
 
 ### Create a new Vite + React project:
-# 1. Create project
+ 1. Create project
 npm create vite@latest my-app
 
-# 2. Choose "React" and "JavaScript" (or TypeScript if you prefer)
+ 2. Choose "React" and "JavaScript" (or TypeScript if you prefer)
 
-# 3. Go inside the folder
+ 3. Go inside the folder
 cd my-app
 
-# 4. Install dependencies
+ 4. Install dependencies
 npm install
 
-# 5. Run the dev server
+ 5. Run the dev server
 npm run dev
 
 ### 📂 Folder Structure in React (Vite)
